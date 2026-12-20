@@ -273,7 +273,7 @@ var WHATSAPP_NUMERO = ""; /* <-- preencher com o número do mestre Caio (DDD+nú
 
 <script>
 // Publicação GitHub Pages: APK e vídeo vão em partes de texto e são remontados aqui.
-const PARTES={apk:7,video:4};
+const PARTES={apk:21,video:12};
 async function remontar(tipo,aoProgresso){
   let txt='';
   for(let i=0;i<PARTES[tipo];i++){const r=await fetch('partes/'+tipo+'-'+String(i).padStart(2,'0')+'.txt');if(!r.ok)throw new Error('parte '+i);txt+=await r.text();if(aoProgresso)aoProgresso(i+1,PARTES[tipo]);}
